@@ -1,0 +1,401 @@
+order_id,order_date,status,cancel_date,cancel_reason,store_name,category,product_name,amount_hkd
+PO20260001,2026-07-11,Confirmed,,,Home Living,Electronics,Wireless Earbuds Pro,349.71
+PO20260002,2026-07-14,Cancelled,2026-07-15,Out of stock,Tech Hub,Fashion,Linen Shirt,567.81
+PO20260003,2026-07-03,Processing,,,Tech Hub,Fashion,Linen Shirt,292.97
+PO20260004,2026-06-15,Processing,,,HKTV Mall Flagship,Food,Matcha Latte Kit,982.85
+PO20260005,2026-06-22,Confirmed,,,Beauty Lab,Home,Bamboo Storage Box,1227.29
+PO20260006,2026-06-25,Processing,,,Home Living,Electronics,USB-C Hub,791.79
+PO20260007,2026-07-05,Shipped,,,HKTV Mall Flagship,Electronics,Portable SSD 1TB,728.11
+PO20260008,2026-07-07,Confirmed,,,HKTV Mall Flagship,Beauty,Vitamin C Serum,862.68
+PO20260009,2026-06-15,Completed,,,Home Living,Electronics,Portable SSD 1TB,606.6
+PO20260010,2026-06-24,Confirmed,,,Home Living,Home,Bamboo Storage Box,912.64
+PO20260011,2026-07-09,Completed,,,Beauty Lab,Beauty,SPF50 Sunscreen,617.5
+PO20260012,2026-07-14,Processing,,,Beauty Lab,Home,Air Fryer 5L,1060.46
+PO20260013,2026-06-18,Processing,,,Tech Hub,Electronics,Smart Watch SE,1127.68
+PO20260014,2026-06-26,Shipped,,,Home Living,Food,Gift Hamper A,220.02
+PO20260015,2026-07-18,Completed,,,Tech Hub,Fashion,Wool Scarf,540.06
+PO20260016,2026-07-03,Completed,,,HKTV Mall Flagship,Food,Organic Honey 500g,1108.88
+PO20260017,2026-07-21,Shipped,,,Gourmet Kitchen,Food,Organic Honey 500g,518.15
+PO20260018,2026-07-06,Shipped,,,Tech Hub,Electronics,Wireless Earbuds Pro,973.08
+PO20260019,2026-06-08,Shipped,,,Beauty Lab,Home,Vacuum Mini,606.99
+PO20260020,2026-07-03,Completed,,,Home Living,Beauty,Vitamin C Serum,1084.94
+PO20260021,2026-06-10,Confirmed,,,Tech Hub,Home,Bamboo Storage Box,1222.71
+PO20260022,2026-07-09,Shipped,,,HKTV Mall Flagship,Home,Vacuum Mini,185.82
+PO20260023,2026-06-16,Processing,,,Tech Hub,Electronics,Smart Watch SE,1214.64
+PO20260024,2026-06-05,Completed,,,Beauty Lab,Fashion,Canvas Tote,860.81
+PO20260025,2026-06-17,Completed,,,Beauty Lab,Fashion,Wool Scarf,1192.42
+PO20260026,2026-07-16,Confirmed,,,Home Living,Home,Vacuum Mini,587.74
+PO20260027,2026-06-16,Completed,,,Home Living,Beauty,Vitamin C Serum,73.91
+PO20260028,2026-06-01,Cancelled,2026-06-03,Customer request,Beauty Lab,Electronics,Wireless Earbuds Pro,131.04
+PO20260029,2026-07-03,Cancelled,2026-07-07,Delivery delay,Gourmet Kitchen,Beauty,Lip Tint Set,311.94
+PO20260030,2026-07-01,Cancelled,2026-07-04,Payment failed,Gourmet Kitchen,Beauty,Night Cream,282.59
+PO20260031,2026-06-28,Confirmed,,,HKTV Mall Flagship,Food,Dried Mango Pack,877.59
+PO20260032,2026-06-04,Processing,,,HKTV Mall Flagship,Food,Matcha Latte Kit,354.34
+PO20260033,2026-06-09,Confirmed,,,Home Living,Food,Gift Hamper A,617.96
+PO20260034,2026-06-29,Confirmed,,,HKTV Mall Flagship,Fashion,Linen Shirt,851.44
+PO20260035,2026-06-06,Processing,,,Gourmet Kitchen,Beauty,SPF50 Sunscreen,646.31
+PO20260036,2026-06-04,Processing,,,HKTV Mall Flagship,Beauty,Night Cream,1261.9
+PO20260037,2026-06-19,Confirmed,,,Beauty Lab,Food,Dried Mango Pack,281.95
+PO20260038,2026-07-08,Completed,,,Home Living,Fashion,Linen Shirt,118.43
+PO20260039,2026-06-04,Cancelled,2026-06-05,Duplicate order,Beauty Lab,Fashion,Linen Shirt,132.42
+PO20260040,2026-06-08,Processing,,,Tech Hub,Fashion,Canvas Tote,780.45
+PO20260041,2026-07-13,Completed,,,Home Living,Fashion,Slip-on Sneakers,299.65
+PO20260042,2026-06-17,Confirmed,,,Home Living,Food,Gift Hamper A,611.3
+PO20260043,2026-06-01,Completed,,,HKTV Mall Flagship,Food,Organic Honey 500g,710.37
+PO20260044,2026-06-23,Shipped,,,Home Living,Electronics,Smart Watch SE,399.1
+PO20260045,2026-07-10,Completed,,,Tech Hub,Fashion,Linen Shirt,416.83
+PO20260046,2026-06-17,Completed,,,Tech Hub,Electronics,Wireless Earbuds Pro,239.51
+PO20260047,2026-07-16,Confirmed,,,Home Living,Home,Bamboo Storage Box,670.66
+PO20260048,2026-06-06,Shipped,,,HKTV Mall Flagship,Food,Matcha Latte Kit,52.37
+PO20260049,2026-06-11,Cancelled,2026-06-16,Out of stock,Tech Hub,Food,Dried Mango Pack,59.91
+PO20260050,2026-07-05,Confirmed,,,Tech Hub,Electronics,USB-C Hub,728.71
+PO20260051,2026-06-20,Confirmed,,,Home Living,Home,Air Fryer 5L,306.81
+PO20260052,2026-06-23,Completed,,,Tech Hub,Fashion,Wool Scarf,971.36
+PO20260053,2026-06-11,Processing,,,HKTV Mall Flagship,Beauty,Night Cream,268.97
+PO20260054,2026-07-22,Cancelled,2026-07-22,Duplicate order,Beauty Lab,Beauty,Lip Tint Set,1018.05
+PO20260055,2026-06-15,Completed,,,Home Living,Beauty,Night Cream,424.0
+PO20260056,2026-06-15,Shipped,,,Gourmet Kitchen,Electronics,Smart Watch SE,452.42
+PO20260057,2026-06-23,Cancelled,2026-06-25,Out of stock,Tech Hub,Fashion,Wool Scarf,455.98
+PO20260058,2026-07-08,Shipped,,,HKTV Mall Flagship,Home,Air Fryer 5L,782.98
+PO20260059,2026-06-28,Confirmed,,,Gourmet Kitchen,Fashion,Linen Shirt,1156.19
+PO20260060,2026-07-16,Completed,,,Tech Hub,Food,Organic Honey 500g,1188.31
+PO20260061,2026-06-24,Confirmed,,,Home Living,Food,Organic Honey 500g,815.73
+PO20260062,2026-07-17,Completed,,,Gourmet Kitchen,Home,LED Desk Lamp,449.86
+PO20260063,2026-06-13,Confirmed,,,Beauty Lab,Food,Dried Mango Pack,806.31
+PO20260064,2026-06-20,Shipped,,,Gourmet Kitchen,Home,Bamboo Storage Box,1016.05
+PO20260065,2026-06-30,Completed,,,Beauty Lab,Food,Dried Mango Pack,677.77
+PO20260066,2026-07-13,Confirmed,,,Tech Hub,Electronics,USB-C Hub,865.87
+PO20260067,2026-07-19,Confirmed,,,Beauty Lab,Beauty,Lip Tint Set,1041.69
+PO20260068,2026-06-16,Completed,,,Gourmet Kitchen,Food,Organic Honey 500g,558.59
+PO20260069,2026-07-16,Confirmed,,,Gourmet Kitchen,Food,Dried Mango Pack,348.59
+PO20260070,2026-07-19,Processing,,,Beauty Lab,Electronics,Portable SSD 1TB,264.69
+PO20260071,2026-06-04,Shipped,,,HKTV Mall Flagship,Fashion,Canvas Tote,610.36
+PO20260072,2026-07-19,Processing,,,Tech Hub,Food,Dried Mango Pack,597.37
+PO20260073,2026-06-29,Completed,,,Home Living,Home,Bamboo Storage Box,991.48
+PO20260074,2026-06-18,Confirmed,,,Home Living,Food,Organic Honey 500g,336.9
+PO20260075,2026-06-09,Confirmed,,,Gourmet Kitchen,Beauty,SPF50 Sunscreen,902.95
+PO20260076,2026-06-27,Cancelled,2026-06-30,Duplicate order,Tech Hub,Food,Matcha Latte Kit,622.02
+PO20260077,2026-07-20,Cancelled,2026-07-22,Payment failed,Tech Hub,Fashion,Linen Shirt,516.63
+PO20260078,2026-07-19,Completed,,,Tech Hub,Food,Dried Mango Pack,968.94
+PO20260079,2026-07-02,Processing,,,Gourmet Kitchen,Beauty,Lip Tint Set,646.31
+PO20260080,2026-07-17,Processing,,,Beauty Lab,Beauty,Night Cream,1256.25
+PO20260081,2026-07-08,Processing,,,HKTV Mall Flagship,Fashion,Linen Shirt,839.87
+PO20260082,2026-06-12,Shipped,,,Gourmet Kitchen,Electronics,USB-C Hub,451.3
+PO20260083,2026-07-19,Cancelled,2026-07-19,Price change,Gourmet Kitchen,Food,Matcha Latte Kit,358.8
+PO20260084,2026-07-05,Confirmed,,,Beauty Lab,Electronics,USB-C Hub,848.98
+PO20260085,2026-07-19,Completed,,,Beauty Lab,Electronics,Smart Watch SE,1081.93
+PO20260086,2026-06-09,Shipped,,,Tech Hub,Food,Organic Honey 500g,1215.64
+PO20260087,2026-07-20,Confirmed,,,Tech Hub,Home,Bamboo Storage Box,796.13
+PO20260088,2026-07-20,Processing,,,HKTV Mall Flagship,Beauty,Lip Tint Set,760.94
+PO20260089,2026-06-26,Confirmed,,,Tech Hub,Beauty,Vitamin C Serum,898.84
+PO20260090,2026-07-15,Processing,,,Tech Hub,Home,Air Fryer 5L,1012.21
+PO20260091,2026-07-13,Cancelled,2026-07-16,Duplicate order,Tech Hub,Home,Air Fryer 5L,845.77
+PO20260092,2026-06-07,Shipped,,,Gourmet Kitchen,Food,Matcha Latte Kit,919.4
+PO20260093,2026-07-10,Shipped,,,Gourmet Kitchen,Fashion,Wool Scarf,584.63
+PO20260094,2026-06-21,Processing,,,Home Living,Beauty,Vitamin C Serum,1134.17
+PO20260095,2026-07-07,Completed,,,Home Living,Fashion,Wool Scarf,83.36
+PO20260096,2026-07-02,Shipped,,,Home Living,Beauty,Lip Tint Set,467.3
+PO20260097,2026-07-06,Completed,,,HKTV Mall Flagship,Electronics,Smart Watch SE,345.35
+PO20260098,2026-07-15,Cancelled,2026-07-16,Duplicate order,Gourmet Kitchen,Food,Dried Mango Pack,1024.89
+PO20260099,2026-07-15,Shipped,,,Tech Hub,Beauty,Lip Tint Set,502.63
+PO20260100,2026-06-28,Shipped,,,Home Living,Fashion,Slip-on Sneakers,913.92
+PO20260101,2026-06-15,Completed,,,Home Living,Electronics,Smart Watch SE,195.29
+PO20260102,2026-06-13,Shipped,,,Home Living,Beauty,Night Cream,940.69
+PO20260103,2026-06-07,Completed,,,Beauty Lab,Beauty,Lip Tint Set,492.61
+PO20260104,2026-06-18,Processing,,,Tech Hub,Electronics,Wireless Earbuds Pro,407.91
+PO20260105,2026-06-07,Confirmed,,,Gourmet Kitchen,Electronics,USB-C Hub,637.78
+PO20260106,2026-06-17,Cancelled,2026-06-22,Price change,HKTV Mall Flagship,Food,Organic Honey 500g,541.67
+PO20260107,2026-06-04,Cancelled,2026-06-05,Customer request,Tech Hub,Beauty,SPF50 Sunscreen,1217.32
+PO20260108,2026-07-06,Shipped,,,Tech Hub,Food,Gift Hamper A,516.63
+PO20260109,2026-07-08,Confirmed,,,Tech Hub,Food,Matcha Latte Kit,813.11
+PO20260110,2026-07-19,Completed,,,Home Living,Beauty,SPF50 Sunscreen,861.65
+PO20260111,2026-07-06,Processing,,,HKTV Mall Flagship,Electronics,Smart Watch SE,551.29
+PO20260112,2026-06-19,Processing,,,Home Living,Electronics,Smart Watch SE,918.97
+PO20260113,2026-06-05,Processing,,,Tech Hub,Beauty,Lip Tint Set,862.58
+PO20260114,2026-06-08,Confirmed,,,Beauty Lab,Fashion,Canvas Tote,1167.16
+PO20260115,2026-06-04,Shipped,,,Tech Hub,Beauty,Lip Tint Set,970.72
+PO20260116,2026-06-29,Processing,,,Home Living,Electronics,Portable SSD 1TB,910.07
+PO20260117,2026-06-29,Confirmed,,,Gourmet Kitchen,Electronics,Wireless Earbuds Pro,952.95
+PO20260118,2026-06-06,Completed,,,Home Living,Beauty,Vitamin C Serum,757.94
+PO20260119,2026-07-01,Processing,,,Home Living,Fashion,Wool Scarf,271.59
+PO20260120,2026-06-06,Completed,,,Gourmet Kitchen,Food,Matcha Latte Kit,458.64
+PO20260121,2026-06-22,Confirmed,,,Home Living,Food,Dried Mango Pack,864.3
+PO20260122,2026-06-30,Processing,,,Home Living,Electronics,USB-C Hub,446.27
+PO20260123,2026-07-03,Processing,,,Gourmet Kitchen,Electronics,Portable SSD 1TB,114.78
+PO20260124,2026-07-11,Cancelled,2026-07-13,Duplicate order,Beauty Lab,Food,Organic Honey 500g,377.01
+PO20260125,2026-07-15,Completed,,,HKTV Mall Flagship,Food,Organic Honey 500g,1246.92
+PO20260126,2026-07-16,Completed,,,Tech Hub,Beauty,Lip Tint Set,64.85
+PO20260127,2026-06-08,Shipped,,,Beauty Lab,Food,Organic Honey 500g,662.0
+PO20260128,2026-06-27,Cancelled,2026-06-28,Delivery delay,Beauty Lab,Food,Dried Mango Pack,610.76
+PO20260129,2026-07-03,Shipped,,,Home Living,Beauty,Vitamin C Serum,999.94
+PO20260130,2026-07-21,Processing,,,HKTV Mall Flagship,Fashion,Slip-on Sneakers,396.46
+PO20260131,2026-06-10,Processing,,,Home Living,Food,Dried Mango Pack,457.57
+PO20260132,2026-06-30,Processing,,,Beauty Lab,Home,Bamboo Storage Box,752.45
+PO20260133,2026-06-03,Completed,,,Gourmet Kitchen,Home,Vacuum Mini,523.65
+PO20260134,2026-07-02,Confirmed,,,Tech Hub,Electronics,Smart Watch SE,1237.32
+PO20260135,2026-06-29,Completed,,,HKTV Mall Flagship,Electronics,Portable SSD 1TB,938.05
+PO20260136,2026-06-05,Confirmed,,,Home Living,Food,Matcha Latte Kit,815.86
+PO20260137,2026-06-22,Processing,,,Home Living,Fashion,Wool Scarf,820.22
+PO20260138,2026-07-05,Completed,,,Beauty Lab,Electronics,Wireless Earbuds Pro,825.59
+PO20260139,2026-07-18,Confirmed,,,HKTV Mall Flagship,Electronics,Portable SSD 1TB,984.78
+PO20260140,2026-06-29,Shipped,,,HKTV Mall Flagship,Beauty,Lip Tint Set,104.66
+PO20260141,2026-06-23,Completed,,,Beauty Lab,Home,Vacuum Mini,348.85
+PO20260142,2026-06-11,Completed,,,Tech Hub,Beauty,Vitamin C Serum,1120.87
+PO20260143,2026-07-02,Shipped,,,Beauty Lab,Fashion,Canvas Tote,616.14
+PO20260144,2026-07-13,Processing,,,Home Living,Electronics,Portable SSD 1TB,882.82
+PO20260145,2026-06-23,Shipped,,,Gourmet Kitchen,Fashion,Slip-on Sneakers,898.47
+PO20260146,2026-06-13,Shipped,,,HKTV Mall Flagship,Food,Dried Mango Pack,340.24
+PO20260147,2026-07-15,Confirmed,,,Gourmet Kitchen,Home,Air Fryer 5L,386.16
+PO20260148,2026-07-09,Completed,,,Beauty Lab,Food,Matcha Latte Kit,795.9
+PO20260149,2026-07-10,Shipped,,,HKTV Mall Flagship,Home,Bamboo Storage Box,1160.99
+PO20260150,2026-07-21,Cancelled,2026-07-23,Payment failed,Tech Hub,Food,Organic Honey 500g,497.51
+PO20260151,2026-07-18,Shipped,,,Beauty Lab,Food,Gift Hamper A,210.82
+PO20260152,2026-07-04,Processing,,,Beauty Lab,Fashion,Slip-on Sneakers,364.59
+PO20260153,2026-07-22,Cancelled,2026-07-23,Price change,HKTV Mall Flagship,Home,LED Desk Lamp,624.98
+PO20260154,2026-07-17,Cancelled,2026-07-21,Customer request,HKTV Mall Flagship,Food,Matcha Latte Kit,1022.12
+PO20260155,2026-06-30,Shipped,,,Tech Hub,Home,LED Desk Lamp,517.42
+PO20260156,2026-06-07,Shipped,,,HKTV Mall Flagship,Beauty,Night Cream,811.28
+PO20260157,2026-07-10,Processing,,,Gourmet Kitchen,Beauty,Vitamin C Serum,1168.37
+PO20260158,2026-06-08,Confirmed,,,HKTV Mall Flagship,Beauty,Vitamin C Serum,422.98
+PO20260159,2026-06-16,Processing,,,Gourmet Kitchen,Fashion,Canvas Tote,606.89
+PO20260160,2026-07-08,Shipped,,,HKTV Mall Flagship,Beauty,Night Cream,1075.11
+PO20260161,2026-06-03,Shipped,,,Gourmet Kitchen,Home,Bamboo Storage Box,595.87
+PO20260162,2026-06-07,Confirmed,,,HKTV Mall Flagship,Home,LED Desk Lamp,538.51
+PO20260163,2026-06-30,Cancelled,2026-07-02,Out of stock,Tech Hub,Electronics,Smart Watch SE,1244.39
+PO20260164,2026-06-09,Completed,,,HKTV Mall Flagship,Fashion,Canvas Tote,1070.34
+PO20260165,2026-06-15,Completed,,,Tech Hub,Home,Bamboo Storage Box,51.49
+PO20260166,2026-06-09,Completed,,,Beauty Lab,Fashion,Slip-on Sneakers,183.43
+PO20260167,2026-06-01,Confirmed,,,Tech Hub,Home,Bamboo Storage Box,446.89
+PO20260168,2026-06-09,Confirmed,,,HKTV Mall Flagship,Food,Organic Honey 500g,634.74
+PO20260169,2026-06-29,Shipped,,,Tech Hub,Fashion,Canvas Tote,101.43
+PO20260170,2026-06-30,Confirmed,,,Gourmet Kitchen,Electronics,Wireless Earbuds Pro,1091.87
+PO20260171,2026-07-02,Completed,,,HKTV Mall Flagship,Food,Organic Honey 500g,444.84
+PO20260172,2026-06-18,Processing,,,Gourmet Kitchen,Fashion,Slip-on Sneakers,1273.38
+PO20260173,2026-07-03,Completed,,,HKTV Mall Flagship,Fashion,Wool Scarf,1025.09
+PO20260174,2026-06-28,Processing,,,Gourmet Kitchen,Food,Gift Hamper A,465.56
+PO20260175,2026-07-17,Completed,,,Gourmet Kitchen,Electronics,USB-C Hub,433.03
+PO20260176,2026-07-14,Cancelled,2026-07-14,Price change,HKTV Mall Flagship,Food,Organic Honey 500g,1072.74
+PO20260177,2026-07-18,Shipped,,,Tech Hub,Home,Bamboo Storage Box,121.9
+PO20260178,2026-07-13,Processing,,,Home Living,Electronics,Portable SSD 1TB,1124.28
+PO20260179,2026-07-17,Completed,,,Tech Hub,Electronics,USB-C Hub,432.94
+PO20260180,2026-06-10,Confirmed,,,HKTV Mall Flagship,Food,Gift Hamper A,479.34
+PO20260181,2026-07-19,Confirmed,,,Gourmet Kitchen,Home,Bamboo Storage Box,1089.23
+PO20260182,2026-07-09,Shipped,,,Beauty Lab,Home,Air Fryer 5L,384.67
+PO20260183,2026-06-23,Completed,,,Beauty Lab,Electronics,Smart Watch SE,745.71
+PO20260184,2026-07-18,Shipped,,,Tech Hub,Electronics,Wireless Earbuds Pro,313.04
+PO20260185,2026-06-11,Confirmed,,,Home Living,Home,LED Desk Lamp,1005.06
+PO20260186,2026-06-04,Cancelled,2026-06-07,Price change,Tech Hub,Beauty,SPF50 Sunscreen,109.31
+PO20260187,2026-06-28,Confirmed,,,Gourmet Kitchen,Food,Dried Mango Pack,384.54
+PO20260188,2026-06-23,Shipped,,,Home Living,Food,Organic Honey 500g,883.56
+PO20260189,2026-06-03,Completed,,,Tech Hub,Beauty,Night Cream,115.49
+PO20260190,2026-07-20,Cancelled,2026-07-25,Duplicate order,Home Living,Beauty,Lip Tint Set,452.25
+PO20260191,2026-06-12,Shipped,,,Tech Hub,Beauty,Night Cream,914.92
+PO20260192,2026-06-05,Shipped,,,Gourmet Kitchen,Food,Organic Honey 500g,71.09
+PO20260193,2026-07-07,Shipped,,,Gourmet Kitchen,Food,Dried Mango Pack,404.68
+PO20260194,2026-06-11,Completed,,,Home Living,Fashion,Wool Scarf,156.58
+PO20260195,2026-06-28,Shipped,,,Tech Hub,Fashion,Wool Scarf,144.89
+PO20260196,2026-06-15,Completed,,,HKTV Mall Flagship,Home,Bamboo Storage Box,676.92
+PO20260197,2026-07-20,Completed,,,Beauty Lab,Home,LED Desk Lamp,339.08
+PO20260198,2026-06-12,Processing,,,HKTV Mall Flagship,Fashion,Canvas Tote,266.24
+PO20260199,2026-06-30,Shipped,,,Tech Hub,Fashion,Wool Scarf,840.17
+PO20260200,2026-07-11,Shipped,,,Gourmet Kitchen,Home,Bamboo Storage Box,132.13
+PO20260201,2026-07-21,Processing,,,Home Living,Home,Air Fryer 5L,673.04
+PO20260202,2026-06-03,Confirmed,,,Home Living,Electronics,USB-C Hub,142.53
+PO20260203,2026-07-10,Confirmed,,,Gourmet Kitchen,Fashion,Wool Scarf,762.97
+PO20260204,2026-06-29,Confirmed,,,Home Living,Fashion,Canvas Tote,793.37
+PO20260205,2026-06-29,Completed,,,HKTV Mall Flagship,Electronics,USB-C Hub,669.6
+PO20260206,2026-07-16,Shipped,,,Tech Hub,Food,Dried Mango Pack,692.03
+PO20260207,2026-06-19,Cancelled,2026-06-24,Price change,Home Living,Food,Dried Mango Pack,884.4
+PO20260208,2026-06-22,Shipped,,,HKTV Mall Flagship,Electronics,USB-C Hub,735.41
+PO20260209,2026-07-17,Shipped,,,Home Living,Fashion,Canvas Tote,148.41
+PO20260210,2026-06-20,Cancelled,2026-06-24,Duplicate order,Tech Hub,Food,Gift Hamper A,921.28
+PO20260211,2026-07-12,Shipped,,,Tech Hub,Home,Bamboo Storage Box,163.13
+PO20260212,2026-06-02,Processing,,,Beauty Lab,Home,LED Desk Lamp,1219.84
+PO20260213,2026-06-13,Confirmed,,,Beauty Lab,Beauty,SPF50 Sunscreen,143.07
+PO20260214,2026-07-03,Processing,,,Home Living,Fashion,Linen Shirt,1127.72
+PO20260215,2026-06-10,Processing,,,Tech Hub,Beauty,SPF50 Sunscreen,1044.74
+PO20260216,2026-06-03,Processing,,,Beauty Lab,Food,Matcha Latte Kit,1242.53
+PO20260217,2026-06-15,Completed,,,Home Living,Fashion,Canvas Tote,1237.62
+PO20260218,2026-06-24,Processing,,,Gourmet Kitchen,Fashion,Wool Scarf,995.95
+PO20260219,2026-06-11,Shipped,,,Home Living,Beauty,SPF50 Sunscreen,112.29
+PO20260220,2026-07-06,Processing,,,Home Living,Electronics,Wireless Earbuds Pro,151.33
+PO20260221,2026-07-03,Processing,,,HKTV Mall Flagship,Beauty,Night Cream,1213.98
+PO20260222,2026-06-23,Processing,,,HKTV Mall Flagship,Electronics,Portable SSD 1TB,536.43
+PO20260223,2026-06-06,Shipped,,,HKTV Mall Flagship,Home,Bamboo Storage Box,440.62
+PO20260224,2026-07-21,Completed,,,HKTV Mall Flagship,Beauty,SPF50 Sunscreen,401.44
+PO20260225,2026-07-19,Cancelled,2026-07-21,Out of stock,Tech Hub,Food,Dried Mango Pack,54.47
+PO20260226,2026-06-10,Confirmed,,,HKTV Mall Flagship,Fashion,Wool Scarf,1004.24
+PO20260227,2026-06-04,Cancelled,2026-06-07,Delivery delay,Tech Hub,Beauty,Night Cream,611.16
+PO20260228,2026-07-05,Cancelled,2026-07-07,Out of stock,Beauty Lab,Electronics,Smart Watch SE,406.85
+PO20260229,2026-07-07,Confirmed,,,HKTV Mall Flagship,Food,Gift Hamper A,692.93
+PO20260230,2026-06-25,Confirmed,,,Gourmet Kitchen,Food,Organic Honey 500g,1256.64
+PO20260231,2026-06-23,Shipped,,,Beauty Lab,Electronics,USB-C Hub,950.98
+PO20260232,2026-06-09,Processing,,,Tech Hub,Electronics,USB-C Hub,465.09
+PO20260233,2026-07-15,Processing,,,Beauty Lab,Food,Gift Hamper A,125.74
+PO20260234,2026-06-03,Shipped,,,HKTV Mall Flagship,Home,Bamboo Storage Box,1022.65
+PO20260235,2026-06-20,Cancelled,2026-06-25,Out of stock,Tech Hub,Fashion,Wool Scarf,631.23
+PO20260236,2026-06-19,Processing,,,Home Living,Home,Air Fryer 5L,384.6
+PO20260237,2026-06-26,Processing,,,Home Living,Food,Dried Mango Pack,1247.63
+PO20260238,2026-06-24,Cancelled,2026-06-28,Out of stock,HKTV Mall Flagship,Fashion,Slip-on Sneakers,943.76
+PO20260239,2026-07-05,Shipped,,,HKTV Mall Flagship,Home,LED Desk Lamp,146.64
+PO20260240,2026-06-29,Confirmed,,,Beauty Lab,Fashion,Wool Scarf,897.79
+PO20260241,2026-07-17,Confirmed,,,Home Living,Home,Vacuum Mini,835.83
+PO20260242,2026-06-05,Confirmed,,,Tech Hub,Food,Matcha Latte Kit,1034.95
+PO20260243,2026-06-10,Shipped,,,HKTV Mall Flagship,Fashion,Wool Scarf,203.52
+PO20260244,2026-06-24,Shipped,,,Tech Hub,Food,Organic Honey 500g,237.04
+PO20260245,2026-06-24,Shipped,,,Tech Hub,Food,Organic Honey 500g,217.64
+PO20260246,2026-07-12,Processing,,,HKTV Mall Flagship,Home,Bamboo Storage Box,79.93
+PO20260247,2026-07-06,Shipped,,,Home Living,Electronics,USB-C Hub,915.37
+PO20260248,2026-07-15,Cancelled,2026-07-16,Price change,HKTV Mall Flagship,Food,Gift Hamper A,215.22
+PO20260249,2026-06-29,Shipped,,,Home Living,Electronics,USB-C Hub,922.15
+PO20260250,2026-06-20,Cancelled,2026-06-21,Out of stock,Home Living,Beauty,SPF50 Sunscreen,674.79
+PO20260251,2026-06-16,Completed,,,Home Living,Food,Organic Honey 500g,730.55
+PO20260252,2026-07-10,Processing,,,Home Living,Electronics,Wireless Earbuds Pro,538.53
+PO20260253,2026-07-04,Confirmed,,,Tech Hub,Food,Dried Mango Pack,138.86
+PO20260254,2026-06-29,Completed,,,Beauty Lab,Food,Matcha Latte Kit,1129.65
+PO20260255,2026-07-20,Cancelled,2026-07-20,Delivery delay,Tech Hub,Beauty,Night Cream,1170.0
+PO20260256,2026-06-10,Shipped,,,Beauty Lab,Home,Bamboo Storage Box,445.52
+PO20260257,2026-07-04,Shipped,,,Home Living,Home,Air Fryer 5L,289.84
+PO20260258,2026-06-09,Completed,,,Tech Hub,Home,Air Fryer 5L,837.7
+PO20260259,2026-06-11,Confirmed,,,Tech Hub,Fashion,Slip-on Sneakers,98.75
+PO20260260,2026-06-03,Confirmed,,,Beauty Lab,Fashion,Slip-on Sneakers,992.89
+PO20260261,2026-07-02,Processing,,,Home Living,Fashion,Slip-on Sneakers,642.99
+PO20260262,2026-06-20,Processing,,,HKTV Mall Flagship,Food,Organic Honey 500g,242.76
+PO20260263,2026-06-14,Shipped,,,Home Living,Home,Bamboo Storage Box,1109.35
+PO20260264,2026-06-26,Processing,,,Tech Hub,Beauty,Lip Tint Set,739.95
+PO20260265,2026-06-08,Cancelled,2026-06-11,Delivery delay,Beauty Lab,Home,Vacuum Mini,221.56
+PO20260266,2026-06-27,Completed,,,Home Living,Beauty,SPF50 Sunscreen,1198.38
+PO20260267,2026-07-19,Processing,,,Tech Hub,Beauty,Night Cream,623.12
+PO20260268,2026-06-02,Shipped,,,Tech Hub,Electronics,Portable SSD 1TB,611.31
+PO20260269,2026-06-04,Processing,,,Gourmet Kitchen,Electronics,USB-C Hub,784.14
+PO20260270,2026-06-19,Shipped,,,HKTV Mall Flagship,Fashion,Linen Shirt,578.9
+PO20260271,2026-07-19,Completed,,,HKTV Mall Flagship,Food,Matcha Latte Kit,541.52
+PO20260272,2026-06-24,Shipped,,,HKTV Mall Flagship,Fashion,Slip-on Sneakers,523.98
+PO20260273,2026-07-10,Shipped,,,Beauty Lab,Fashion,Linen Shirt,1249.3
+PO20260274,2026-07-06,Confirmed,,,Beauty Lab,Home,Bamboo Storage Box,790.23
+PO20260275,2026-06-03,Completed,,,Home Living,Electronics,Smart Watch SE,1038.49
+PO20260276,2026-07-09,Processing,,,Home Living,Fashion,Canvas Tote,1195.45
+PO20260277,2026-07-10,Shipped,,,Tech Hub,Home,LED Desk Lamp,1068.45
+PO20260278,2026-07-01,Shipped,,,Home Living,Electronics,USB-C Hub,878.13
+PO20260279,2026-07-21,Completed,,,Home Living,Electronics,Portable SSD 1TB,1239.43
+PO20260280,2026-07-17,Processing,,,Beauty Lab,Electronics,Portable SSD 1TB,693.85
+PO20260281,2026-06-10,Cancelled,2026-06-10,Duplicate order,Tech Hub,Beauty,Vitamin C Serum,1216.19
+PO20260282,2026-06-21,Processing,,,Gourmet Kitchen,Food,Gift Hamper A,898.7
+PO20260283,2026-07-18,Processing,,,Tech Hub,Electronics,Smart Watch SE,303.44
+PO20260284,2026-07-04,Shipped,,,Beauty Lab,Food,Matcha Latte Kit,614.31
+PO20260285,2026-07-14,Shipped,,,Beauty Lab,Home,Vacuum Mini,1227.44
+PO20260286,2026-06-15,Processing,,,Beauty Lab,Home,LED Desk Lamp,898.38
+PO20260287,2026-06-23,Processing,,,Home Living,Fashion,Slip-on Sneakers,198.15
+PO20260288,2026-06-26,Confirmed,,,Home Living,Home,Bamboo Storage Box,99.83
+PO20260289,2026-06-23,Shipped,,,Gourmet Kitchen,Food,Matcha Latte Kit,311.63
+PO20260290,2026-07-06,Completed,,,HKTV Mall Flagship,Home,Bamboo Storage Box,806.51
+PO20260291,2026-06-04,Processing,,,Beauty Lab,Fashion,Canvas Tote,112.67
+PO20260292,2026-06-07,Processing,,,Tech Hub,Beauty,Vitamin C Serum,1252.79
+PO20260293,2026-07-01,Cancelled,2026-07-01,Price change,Home Living,Beauty,Lip Tint Set,399.63
+PO20260294,2026-07-07,Confirmed,,,Beauty Lab,Beauty,Vitamin C Serum,562.83
+PO20260295,2026-06-26,Cancelled,2026-06-30,Delivery delay,Home Living,Food,Gift Hamper A,1128.15
+PO20260296,2026-06-07,Processing,,,Gourmet Kitchen,Home,LED Desk Lamp,1266.57
+PO20260297,2026-06-09,Completed,,,Home Living,Fashion,Wool Scarf,285.54
+PO20260298,2026-07-17,Shipped,,,Beauty Lab,Food,Matcha Latte Kit,65.35
+PO20260299,2026-07-07,Processing,,,Tech Hub,Beauty,SPF50 Sunscreen,1102.77
+PO20260300,2026-07-03,Completed,,,Gourmet Kitchen,Home,Air Fryer 5L,872.52
+PO20260301,2026-07-01,Shipped,,,HKTV Mall Flagship,Home,Bamboo Storage Box,369.29
+PO20260302,2026-06-22,Confirmed,,,Home Living,Home,Air Fryer 5L,853.34
+PO20260303,2026-07-13,Shipped,,,Home Living,Electronics,Portable SSD 1TB,244.77
+PO20260304,2026-07-15,Completed,,,Home Living,Electronics,USB-C Hub,805.22
+PO20260305,2026-07-01,Processing,,,Tech Hub,Beauty,Night Cream,508.31
+PO20260306,2026-07-19,Confirmed,,,Beauty Lab,Fashion,Canvas Tote,886.18
+PO20260307,2026-07-04,Cancelled,2026-07-08,Delivery delay,HKTV Mall Flagship,Food,Matcha Latte Kit,1178.05
+PO20260308,2026-06-13,Confirmed,,,Beauty Lab,Fashion,Canvas Tote,452.24
+PO20260309,2026-07-14,Confirmed,,,HKTV Mall Flagship,Beauty,Night Cream,1155.43
+PO20260310,2026-06-30,Shipped,,,Gourmet Kitchen,Beauty,Night Cream,742.74
+PO20260311,2026-07-17,Confirmed,,,Home Living,Electronics,Portable SSD 1TB,1053.87
+PO20260312,2026-06-03,Cancelled,2026-06-03,Duplicate order,HKTV Mall Flagship,Food,Matcha Latte Kit,714.71
+PO20260313,2026-06-03,Processing,,,Beauty Lab,Home,Vacuum Mini,995.37
+PO20260314,2026-06-24,Completed,,,Gourmet Kitchen,Food,Dried Mango Pack,510.8
+PO20260315,2026-07-12,Completed,,,Beauty Lab,Home,Air Fryer 5L,1271.19
+PO20260316,2026-07-17,Processing,,,HKTV Mall Flagship,Beauty,Vitamin C Serum,1253.5
+PO20260317,2026-07-05,Completed,,,Beauty Lab,Food,Gift Hamper A,615.49
+PO20260318,2026-07-17,Confirmed,,,Gourmet Kitchen,Electronics,Wireless Earbuds Pro,805.59
+PO20260319,2026-06-16,Confirmed,,,HKTV Mall Flagship,Beauty,Vitamin C Serum,779.74
+PO20260320,2026-06-16,Confirmed,,,Gourmet Kitchen,Electronics,Portable SSD 1TB,336.71
+PO20260321,2026-06-09,Shipped,,,Beauty Lab,Fashion,Slip-on Sneakers,1053.05
+PO20260322,2026-07-07,Completed,,,Beauty Lab,Fashion,Slip-on Sneakers,419.77
+PO20260323,2026-06-27,Completed,,,HKTV Mall Flagship,Home,LED Desk Lamp,733.88
+PO20260324,2026-07-11,Processing,,,HKTV Mall Flagship,Food,Dried Mango Pack,1245.86
+PO20260325,2026-07-21,Completed,,,Gourmet Kitchen,Fashion,Slip-on Sneakers,550.98
+PO20260326,2026-07-19,Completed,,,Beauty Lab,Fashion,Wool Scarf,1094.39
+PO20260327,2026-07-22,Completed,,,Tech Hub,Food,Organic Honey 500g,556.42
+PO20260328,2026-06-25,Cancelled,2026-06-28,Payment failed,Beauty Lab,Beauty,Lip Tint Set,454.88
+PO20260329,2026-06-06,Confirmed,,,HKTV Mall Flagship,Fashion,Canvas Tote,378.74
+PO20260330,2026-06-05,Shipped,,,Gourmet Kitchen,Beauty,SPF50 Sunscreen,305.35
+PO20260331,2026-06-01,Completed,,,HKTV Mall Flagship,Beauty,SPF50 Sunscreen,968.16
+PO20260332,2026-07-15,Shipped,,,Gourmet Kitchen,Fashion,Canvas Tote,1175.44
+PO20260333,2026-06-25,Processing,,,Home Living,Food,Matcha Latte Kit,370.24
+PO20260334,2026-06-30,Processing,,,Home Living,Electronics,Portable SSD 1TB,1174.46
+PO20260335,2026-06-03,Processing,,,Beauty Lab,Fashion,Canvas Tote,67.98
+PO20260336,2026-06-19,Completed,,,Home Living,Beauty,SPF50 Sunscreen,331.38
+PO20260337,2026-07-02,Processing,,,Home Living,Fashion,Slip-on Sneakers,988.46
+PO20260338,2026-06-30,Completed,,,Beauty Lab,Beauty,Lip Tint Set,220.43
+PO20260339,2026-07-05,Confirmed,,,HKTV Mall Flagship,Electronics,Wireless Earbuds Pro,1212.47
+PO20260340,2026-06-27,Cancelled,2026-07-01,Duplicate order,HKTV Mall Flagship,Beauty,SPF50 Sunscreen,919.23
+PO20260341,2026-06-24,Processing,,,Gourmet Kitchen,Electronics,Portable SSD 1TB,67.38
+PO20260342,2026-06-01,Cancelled,2026-06-06,Price change,Tech Hub,Electronics,USB-C Hub,1252.25
+PO20260343,2026-06-28,Shipped,,,HKTV Mall Flagship,Beauty,Vitamin C Serum,694.04
+PO20260344,2026-06-23,Completed,,,HKTV Mall Flagship,Home,Vacuum Mini,507.6
+PO20260345,2026-07-15,Confirmed,,,HKTV Mall Flagship,Beauty,Lip Tint Set,853.4
+PO20260346,2026-06-06,Cancelled,2026-06-06,Price change,Gourmet Kitchen,Food,Dried Mango Pack,728.93
+PO20260347,2026-06-11,Confirmed,,,Gourmet Kitchen,Electronics,Portable SSD 1TB,842.53
+PO20260348,2026-07-04,Processing,,,Beauty Lab,Electronics,Smart Watch SE,1158.37
+PO20260349,2026-06-18,Confirmed,,,Home Living,Electronics,Wireless Earbuds Pro,1155.95
+PO20260350,2026-06-12,Processing,,,Beauty Lab,Home,Air Fryer 5L,771.23
+PO20260351,2026-06-05,Processing,,,Tech Hub,Home,Bamboo Storage Box,344.26
+PO20260352,2026-07-14,Confirmed,,,Gourmet Kitchen,Fashion,Slip-on Sneakers,978.91
+PO20260353,2026-07-03,Shipped,,,HKTV Mall Flagship,Home,Air Fryer 5L,586.49
+PO20260354,2026-07-09,Processing,,,Home Living,Fashion,Wool Scarf,84.5
+PO20260355,2026-07-02,Processing,,,Tech Hub,Beauty,Lip Tint Set,1207.49
+PO20260356,2026-06-06,Completed,,,Beauty Lab,Fashion,Slip-on Sneakers,926.55
+PO20260357,2026-06-25,Cancelled,2026-06-27,Duplicate order,Home Living,Beauty,Night Cream,492.38
+PO20260358,2026-06-24,Processing,,,Beauty Lab,Home,Air Fryer 5L,155.55
+PO20260359,2026-06-07,Shipped,,,Home Living,Electronics,Wireless Earbuds Pro,730.8
+PO20260360,2026-06-25,Cancelled,2026-06-29,Out of stock,Gourmet Kitchen,Electronics,USB-C Hub,525.77
+PO20260361,2026-07-07,Shipped,,,Gourmet Kitchen,Fashion,Canvas Tote,256.83
+PO20260362,2026-07-02,Processing,,,Beauty Lab,Beauty,Vitamin C Serum,583.52
+PO20260363,2026-07-21,Processing,,,Home Living,Electronics,USB-C Hub,1211.28
+PO20260364,2026-07-09,Processing,,,Gourmet Kitchen,Fashion,Canvas Tote,179.79
+PO20260365,2026-06-22,Completed,,,Home Living,Fashion,Wool Scarf,590.35
+PO20260366,2026-06-20,Shipped,,,Gourmet Kitchen,Home,Bamboo Storage Box,435.07
+PO20260367,2026-06-19,Processing,,,Home Living,Food,Gift Hamper A,511.3
+PO20260368,2026-06-24,Confirmed,,,Tech Hub,Electronics,Smart Watch SE,1276.63
+PO20260369,2026-07-17,Confirmed,,,Gourmet Kitchen,Food,Gift Hamper A,1030.75
+PO20260370,2026-07-21,Completed,,,Beauty Lab,Food,Dried Mango Pack,828.27
+PO20260371,2026-07-16,Processing,,,HKTV Mall Flagship,Food,Dried Mango Pack,601.25
+PO20260372,2026-07-05,Confirmed,,,Tech Hub,Fashion,Wool Scarf,93.29
+PO20260373,2026-06-07,Cancelled,2026-06-12,Price change,Beauty Lab,Beauty,Lip Tint Set,845.1
+PO20260374,2026-07-12,Cancelled,2026-07-13,Delivery delay,Gourmet Kitchen,Food,Matcha Latte Kit,178.52
+PO20260375,2026-07-18,Completed,,,Gourmet Kitchen,Fashion,Canvas Tote,508.92
+PO20260376,2026-06-23,Confirmed,,,HKTV Mall Flagship,Electronics,Portable SSD 1TB,411.97
+PO20260377,2026-06-08,Processing,,,Home Living,Beauty,Lip Tint Set,470.66
+PO20260378,2026-06-23,Confirmed,,,Gourmet Kitchen,Food,Organic Honey 500g,937.5
+PO20260379,2026-06-20,Completed,,,HKTV Mall Flagship,Electronics,Wireless Earbuds Pro,1094.19
+PO20260380,2026-07-18,Processing,,,Tech Hub,Beauty,SPF50 Sunscreen,245.29
+PO20260381,2026-06-15,Confirmed,,,Beauty Lab,Food,Gift Hamper A,837.07
+PO20260382,2026-07-18,Completed,,,Gourmet Kitchen,Fashion,Canvas Tote,777.59
+PO20260383,2026-06-14,Completed,,,Tech Hub,Home,Air Fryer 5L,173.36
+PO20260384,2026-06-24,Processing,,,Gourmet Kitchen,Home,Bamboo Storage Box,188.39
+PO20260385,2026-07-04,Shipped,,,Tech Hub,Home,Vacuum Mini,531.61
+PO20260386,2026-06-30,Completed,,,Home Living,Fashion,Canvas Tote,1179.82
+PO20260387,2026-06-21,Completed,,,Home Living,Electronics,Smart Watch SE,192.08
+PO20260388,2026-07-03,Completed,,,Tech Hub,Food,Dried Mango Pack,217.85
+PO20260389,2026-07-02,Completed,,,Tech Hub,Fashion,Canvas Tote,253.58
+PO20260390,2026-06-21,Completed,,,Home Living,Food,Organic Honey 500g,1220.67
+PO20260391,2026-06-25,Processing,,,Gourmet Kitchen,Fashion,Wool Scarf,891.55
+PO20260392,2026-07-02,Shipped,,,Tech Hub,Beauty,Vitamin C Serum,86.02
+PO20260393,2026-06-03,Processing,,,Tech Hub,Home,Bamboo Storage Box,403.64
+PO20260394,2026-07-06,Shipped,,,Tech Hub,Fashion,Linen Shirt,188.7
+PO20260395,2026-07-05,Completed,,,Tech Hub,Electronics,Portable SSD 1TB,317.24
+PO20260396,2026-06-20,Processing,,,Home Living,Electronics,Portable SSD 1TB,477.45
+PO20260397,2026-06-08,Processing,,,Tech Hub,Beauty,SPF50 Sunscreen,897.01
+PO20260398,2026-06-11,Shipped,,,Beauty Lab,Fashion,Canvas Tote,1050.27
+PO20260399,2026-07-05,Shipped,,,Home Living,Home,Bamboo Storage Box,1254.13
+PO20260400,2026-07-03,Completed,,,Gourmet Kitchen,Electronics,Smart Watch SE,1179.92
